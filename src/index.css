@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@theme { --font-sans: 'Poppins', 'Hind Siliguri', sans-serif; }
+body { @apply bg-[#07070d] font-sans text-[#eeecff]; }
+/* @utility wave { background: url(/wave.svg) top center / auto 760px no-repeat; @media (width >= 64rem) { background-size: 100% auto; } } */
+@utility card { @apply rounded-[18px] border border-[#b69aff40] bg-linear-150 from-white/9 to-white/2 p-5 shadow-[inset_0_1px_#ffffff30,0_14px_40px_#844dff26]; }
+@utility btn { @apply block rounded-[10px] bg-linear-to-r from-[#5b2be0] to-[#d46ad6] px-6 py-2.5 text-center font-bold sm:inline-block; }
+@utility btn-line { @apply block rounded-[10px] border border-[#00d8ff88] bg-[#00d8ff14] px-6 py-2.5 text-center font-bold sm:inline-block; }
+@utility quote { @apply rounded-[18px] border-l-[6px] border-[#9a7bff] bg-white/6 p-6 text-lg; }
+@utility pill { @apply rounded-full border px-3.5; }
+
+
+@utility page-enter {
+  animation: pageEnter 0.5s ease-out backwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
+}
+
+
+
+@utility wave {
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url(/wave.svg) center / 100% auto no-repeat;
+    animation: waveFloatMobile 8s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  @media (width >= 64rem) {
+    &::before {
+      inset: 0 0 -30vh 0;
+      background-size: cover;
+      animation: waveFloat 16s ease-in-out infinite alternate;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::before {
+      animation: none;
+    }
+  }
+}
+
+@keyframes waveFloatMobile {
+  from { transform: translate3d(0, -3vh, 0); }
+  to   { transform: translate3d(0, 3vh, 0); }
+}
+
+@keyframes waveFloat {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(0, -25vh, 0); }
+}
+
+
+
+
+
+
+
+/* 
+perfect code for wave animation but it has some problem. while it is gonna up and down the 
+web show some stuck problem  */
+
+
+/* @utility wave {
+  background: url(/wave.svg) center / 100% auto no-repeat;
+  animation: waveFlowMobile 8s ease-in-out infinite alternate;
+
+  @media (width >= 64rem) {
+    background-position: center 10%;
+    animation: waveFlow 16s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes waveFlowMobile {
+  from { background-position: center 10%; }
+  to   { background-position: center 25%; }
+}
+
+@keyframes waveFlow {
+  from { background-position: center 10%; }
+  to   { background-position: center -160px; }
+} */
+
+

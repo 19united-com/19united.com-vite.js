@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "siteName": "19 United Organization",
+    "siteNameEn": "19 United Organization",
+    "tagline": "Build unitedly, move forward together.",
+    "description": "A member-based business organization building collective ventures in fashion, agriculture, and real estate."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "vision": "Vision & Mission",
+    "business": "Our Business",
+    "leadership": "Leadership",
+    "members": "Members",
+    "activities": "Activities",
+    "news": "News",
+    "contact": "Contact",
+    "future": "Future Plans",
+    "policies": "Policies",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "lang": {
+    "label": "Language",
+    "bn": "বাংলা",
+    "en": "English"
+  },
+  "home": {
+    "eyebrow": "Member-based business organization",
+    "headline": "Build unitedly, move forward together.",
+    "support": "A strong, united, and sustainable business institution — where collective effort builds lasting prosperity.",
+    "ctaAbout": "About us",
+    "ctaContact": "Contact us",
+    "sectorsTitle": "Our business sectors",
+    "sectorsLead": "We are building collective ventures across three core sectors.",
+    "visionTitle": "Our aim",
+    "visionLead": "New business opportunities, employment, and long-term financial self-reliance for every member.",
+    "visionCta": "See vision & mission",
+    "leadershipTitle": "Leadership",
+    "leadershipLead": "Guided by integrity, transparency, accountability, and responsibility.",
+    "leadershipCta": "Meet leadership",
+    "contactBandTitle": "Get in touch",
+    "contactBandLead": "Reach out for questions, collaboration, or membership information."
+  },
+  "about": {
+    "title": "About us",
+    "lead": "This page presents the full identity of the organization.",
+    "foundedLabel": "Founded",
+    "foundedDate": "11 December 2024",
+    "purposeTitle": "Purpose of establishment",
+    "purpose": "To unite all members under one organization and build profitable enterprises across sectors through shared knowledge, skills, capital, and collective effort.",
+    "idealsTitle": "Core principles",
+    "ideals": [
+      "Unity and mutual trust",
+      "Honesty and transparency",
+      "Discipline and accountability",
+      "Collective effort and lasting prosperity"
+    ],
+    "historyTitle": "Brief history",
+    "history": "19 United Organization was founded on 11 December 2024 to build a member-based business structure where collective progress comes before individual interest."
+  },
+  "vision": {
+    "title": "Vision & mission",
+    "lead": "Our long-term vision and primary objectives.",
+    "visionTitle": "Our vision",
+    "visionBody": "To build a strong, united, and sustainable business institution that creates new opportunities, establishes successful ventures, grows employment, and helps every member become financially self-reliant in the long term.",
+    "visionNote": "Our dream is not only to build a business — but to create a prosperous future and a lasting economic foundation.",
+    "missionTitle": "Our mission",
+    "missionIntro": "To unite all members under one organization and operate profitable businesses across sectors through their knowledge, skills, ideas, resources, and collective effort.",
+    "objectivesTitle": "Key objectives",
+    "objectives": [
+      "Build multiple successful enterprises across business sectors.",
+      "Create pathways to financial growth and self-reliance for every member.",
+      "Strengthen entrepreneurial mindset, leadership, and business skills.",
+      "Build long-term assets through collective investment and teamwork.",
+      "Create new employment and contribute to socio-economic development.",
+      "Operate every business with honesty, transparency, accountability, and responsibility.",
+      "Create a strong, lasting economic foundation for future generations.",
+      "Ensure long-term progress through mutual trust, cooperation, and unity."
+    ],
+    "philosophyTitle": "Core philosophy",
+    "philosophyQuote": "Build unitedly, move forward together.",
+    "philosophyBody": "We believe unity, mutual trust, honesty, discipline, and collective effort can turn any big dream into reality. Our strength is our unity; our goal is shared prosperity; our commitment is a successful future."
+  },
+  "business": {
+    "title": "Our business enterprises",
+    "lead": "Each sector will have its own page for activities, projects, and progress as work begins.",
+    "statusPlanned": "Planned",
+    "statusOperating": "Operating",
+    "detailNote": "Once operations begin, photos, activities, projects, and progress updates will be published here.",
+    "sectors": [
+      {
+        "slug": "fashion",
+        "number": "01",
+        "title": "Fashion & lifestyle",
+        "short": "Apparel, bags, shoes, and fashion accessories.",
+        "status": "planned",
+        "body": "In fashion and lifestyle, we plan ventures in apparel, bags, shoes, and related goods — aiming for quality products and a lasting brand presence."
+      },
+      {
+        "slug": "agro",
+        "number": "02",
+        "title": "Agriculture & farming",
+        "short": "Livestock, fisheries, poultry, and agri-based initiatives.",
+        "status": "planned",
+        "body": "In agriculture and farming, we aim for sustainable production and employment through livestock, fisheries, poultry, and agri-based ventures."
+      },
+      {
+        "slug": "real-estate",
+        "number": "03",
+        "title": "Real estate & property",
+        "short": "Land trading, housing projects, construction, and property investment.",
+        "status": "planned",
+        "body": "In real estate and property, we plan to build lasting assets through land, housing projects, construction, and long-term property investment."
+      }
+    ]
+  },
+  "leadership": {
+    "title": "Our leadership",
+    "lead": "Profiles of the founder, board, and key role holders will be published here.",
+    "note": "Names and photos will only be published with permission.",
+    "roles": [
+      {
+        "title": "Founder & president",
+        "name": "Coming soon",
+        "bio": "Leadership details will be added soon."
+      },
+      {
+        "title": "Board of directors",
+        "name": "Members",
+        "bio": "Board composition and responsibilities will be updated here."
+      }
+    ],
+    "structureTitle": "Leadership structure",
+    "structure": "Leadership is organized around transparency and accountability. A detailed organogram will be added soon."
+  },
+  "members": {
+    "title": "Our members",
+    "lead": "The organization’s strength comes from unity and collective effort.",
+    "countLabel": "Total members",
+    "countValue": "—",
+    "placeholderTitle": "Member profiles",
+    "placeholderBody": "Approved profiles will appear here, including roles and responsibilities."
+  },
+  "activities": {
+    "title": "Activities & achievements",
+    "lead": "Completed work, ongoing projects, and new initiatives will be listed here.",
+    "ongoingTitle": "Ongoing",
+    "plannedTitle": "Planned",
+    "completedTitle": "Completed",
+    "items": [
+      {
+        "status": "planned",
+        "title": "Launch business sectors",
+        "body": "Structuring planned ventures in fashion, agriculture, and real estate."
+      },
+      {
+        "status": "planned",
+        "title": "Strengthen member network",
+        "body": "Training, leadership development, and collective investment frameworks."
+      },
+      {
+        "status": "ongoing",
+        "title": "Institutional identity & website",
+        "body": "Building a clear corporate identity and transparent public information."
+      }
+    ]
+  },
+  "news": {
+    "title": "News & updates",
+    "lead": "Announcements, business updates, and key decisions will appear here.",
+    "empty": "No news published yet. Updates coming soon.",
+    "items": []
+  },
+  "future": {
+    "title": "Future plans",
+    "lead": "Long-term goals — new sectors, employment, and lasting assets.",
+    "items": [
+      "Enter new business sectors",
+      "Create new employment opportunities",
+      "Expand the scope of business",
+      "Build long-term assets",
+      "Establish identity at national and international levels"
+    ]
+  },
+  "policies": {
+    "title": "Policies & documents",
+    "lead": "The following documents are planned for publication to support transparency and trust.",
+    "items": [
+      { "title": "Organization constitution", "status": "Coming soon" },
+      { "title": "Membership policy", "status": "Coming soon" },
+      { "title": "Business management policy", "status": "Coming soon" },
+      { "title": "Privacy policy", "status": "Coming soon" },
+      { "title": "Terms and conditions", "status": "Coming soon" }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Office address, email, phone, and a message form.",
+    "addressLabel": "Office address",
+    "address": "Coming soon",
+    "emailLabel": "Email",
+    "email": "info@19united.org",
+    "phoneLabel": "Phone",
+    "phone": "Coming soon",
+    "socialLabel": "Social media",
+    "social": "Coming soon",
+    "formTitle": "Send a message",
+    "formName": "Name",
+    "formEmail": "Email",
+    "formMessage": "Message",
+    "formSubmit": "Send",
+    "formNote": "Form submit is not connected yet — please email us directly."
+  },
+  "footer": {
+    "blurb": "Unity, trust, and collective effort toward a prosperous future.",
+    "explore": "Explore",
+    "legal": "Policies",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "backToBusiness": "All sectors",
+    "placeholder": "Coming soon"
+  }
+}
