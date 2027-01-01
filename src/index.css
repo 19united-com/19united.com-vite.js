@@ -3,7 +3,7 @@
 body { @apply bg-[#07070d] font-sans text-[#eeecff]; }
 /* @utility wave { background: url(/wave.svg) top center / auto 760px no-repeat; @media (width >= 64rem) { background-size: 100% auto; } } */
 @utility card { @apply rounded-[18px] border border-[#b69aff40] bg-linear-150 from-white/9 to-white/2 p-5 shadow-[inset_0_1px_#ffffff30,0_14px_40px_#844dff26]; }
-@utility btn { @apply block rounded-[10px] bg-linear-to-r from-[#5b2be0] to-[#d46ad6] px-6 py-2.5 text-center font-bold sm:inline-block; }
+@utility btn { @apply block rounded-[10px] bg-linear-to-r from-[#5b2be0] to-[#d46ad6] px-6 py-2.5 text-center font-bold hover:from-indigo-500 hover:to-indigo-400 sm:inline-block; }
 @utility btn-line { @apply block rounded-[10px] border border-[#00d8ff88] bg-[#00d8ff14] px-6 py-2.5 text-center font-bold sm:inline-block; }
 @utility quote { @apply rounded-[18px] border-l-[6px] border-[#9a7bff] bg-white/6 p-6 text-lg; }
 @utility pill { @apply rounded-full border px-3.5; }
